@@ -29,7 +29,7 @@ A low-cost, plug-and-play educational PLC training board based on the **ESP32-WR
 | I2C Expansion | j1 I2c | `GPIO 21 (SDA) / GPIO 22 (SCL)` | Spare I2C Header |
 
 ## Links
-- **OSHWLab Project Page:** `[Add OSHWLab link here]`
+- **OSHWLab Project Page:** https://oshwlab.com/kessoglou/profile
 - **YouTube Demo Video:** https://www.youtube.com/watch?v=iDKSmp7L6JA&t=4s
 - **OpenPLC Editor:** https://autonomylogic.com/
 
