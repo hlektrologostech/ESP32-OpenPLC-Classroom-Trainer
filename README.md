@@ -21,12 +21,12 @@ A low-cost, plug-and-play educational PLC training board based on the **ESP32-WR
 ## OpenPLC Pinout Mapping
 | I/O Type | OpenPLC Address | ESP32 GPIO | Component |
 | :--- | :--- | :--- | :--- |
-| Digital Inputs 1–5 | `%IX0.0` – `%IX0.4` | `[GPIO ...]` | Push Buttons 1–5 |
-| Digital Outputs 1–5 | `%QX0.0` – `%QX0.4` | `[GPIO ...]` | LEDs 1–5 |
-| Analog Inputs 1–3 | `%IW0` – `%IW2` | `[GPIO ...]` | Potentiometers 1–3 |
-| Analog Input 4 | `%IW3` | `[GPIO ...]` | LDR Sensor |
-| Analog Output 1 | `%QW0` | `[GPIO ...]` | Buzzer (PWM) |
-| I2C Expansion | — | `GPIO 21 (SDA) / GPIO 22 (SCL)` | Spare I2C Header |
+| Digital Inputs 1–5 | `%IX0.0` – `%IX0.4` | `[GPIO 32,33,25,2627]` | Push Buttons 1–5 |
+| Digital Outputs 1–5 | `%QX0.0` – `%QX0.4` | `[GPIO 16,17,18,19,23]` | LEDs 1–5 |
+| Analog Inputs 1–3 | `%IW0` – `%IW2` | `[GPIO 36,39,34]` | Potentiometers 1–3 |
+| Analog Input 4 | `%IW3` | `[GPIO 35]` | LDR Sensor |
+| Analog Output 1 | `%QW0` | `[GPIO 4 ]` | Buzzer (PWM) |
+| I2C Expansion | j1 I2c | `GPIO 21 (SDA) / GPIO 22 (SCL)` | Spare I2C Header |
 
 ## Links
 - **OSHWLab Project Page:** `[Add OSHWLab link here]`
