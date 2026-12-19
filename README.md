@@ -30,7 +30,7 @@ A low-cost, plug-and-play educational PLC training board based on the **ESP32-WR
 
 ## Links
 - **OSHWLab Project Page:** `[Add OSHWLab link here]`
-- **YouTube Demo Video:** `[Add YouTube link here]`
+- **YouTube Demo Video:** https://www.youtube.com/watch?v=iDKSmp7L6JA&t=4s
 - **OpenPLC Editor:** https://autonomylogic.com/
 
 ## License
