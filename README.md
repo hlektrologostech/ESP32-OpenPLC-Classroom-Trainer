@@ -2,8 +2,6 @@
 
 A low-cost, plug-and-play educational PLC training board based on the **ESP32-WROOM (38-pin)**, designed specifically for classroom use with **OpenPLC**. Powered entirely via USB (no external power supplies required) and housed in a **100% 3D-printed protective enclosure**.
 
-!(Images\image_56b0f196.jpg)
-
 
 ## Features
 - **Microcontroller:** ESP32-WROOM (38-pin DevKit)
@@ -15,12 +13,12 @@ A low-cost, plug-and-play educational PLC training board based on the **ESP32-WR
 - **Expansion:** 6–7x Spare GPIOs + 1x Spare I2C Header (accessible without opening the case)
 - **Enclosure:** Custom 100% 3D-printed case
 
-## Repository Str![OpenPLC_ESP32_v2_Case_v3.png](Images\OpenPLC_ESP32_v2_Case_v3.png)ucture
+## Repository Structure
 - `/Hardware` – EasyEDA schematic, PCB files, Gerber & BOM
 - `/3D_Enclosure` – STL / STEP files for 3D printing the case
 - `/OpenPLC_Exercises` – Sample OpenPLC Editor projects (Ladder, FBD, ST)
 - `/Images` – Photos of the assembled trainer and pinout diagrams
-![vlcsnap-00001.png](Images\vlcsnap-00001.png)
+
 ## OpenPLC Pinout Mapping
 | I/O Type | OpenPLC Address | ESP32 GPIO | Component |
 | :--- | :--- | :--- | :--- |
