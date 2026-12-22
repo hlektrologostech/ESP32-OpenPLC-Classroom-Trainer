@@ -31,7 +31,7 @@ A low-cost, plug-and-play educational PLC training board based on the **ESP32-WR
 | Analog Output 1 | `%QW0` | `[GPIO 4 ]` | Buzzer (PWM) |
 | I2C Expansion | j1 I2c | `GPIO 21 (SDA) / GPIO 22 (SCL)` | Spare I2C Header |
 
-![]([Images/vlcsnap-00001.png)
+![](Images/vlcsnap-00001.png)
 
 ## Links
 - **OSHWLab Project Page:** https://oshwlab.com/kessoglou/project_zqxhwkbu
