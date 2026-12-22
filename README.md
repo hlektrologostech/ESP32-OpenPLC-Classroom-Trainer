@@ -2,7 +2,7 @@
 
 A low-cost, plug-and-play educational PLC training board based on the **ESP32-WROOM (38-pin)**, designed specifically for classroom use with **OpenPLC**. Powered entirely via USB (no external power supplies required) and housed in a **100% 3D-printed protective enclosure**.
 
-![Βασική εικόνα κατασκευής ](Images\image_56b0f196.jpg)
+![Βασική εικόνα κατασκευής ](\Images\image_56b0f196.jpg)
 ## Features
 - **Microcontroller:** ESP32-WROOM (38-pin DevKit)
 - **Power Supply:** 5V via USB (3.3V logic, safe for students, no external PSU)
