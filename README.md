@@ -13,6 +13,8 @@ A low-cost, plug-and-play educational PLC training board based on the **ESP32-WR
 - **Expansion:** 6–7x Spare GPIOs + 1x Spare I2C Header (accessible without opening the case)
 - **Enclosure:** Custom 100% 3D-printed case
 
+![Enclosure](Images/OpenPLC_ESP32_v2_Case_v3.png)
+
 ## Repository Structure
 - `/Hardware` – EasyEDA schematic, PCB files, Gerber & BOM
 - `/3D_Enclosure` – STL / STEP files for 3D printing the case
@@ -28,6 +30,8 @@ A low-cost, plug-and-play educational PLC training board based on the **ESP32-WR
 | Analog Input 4 | `%IW3` | `[GPIO 35]` | LDR Sensor |
 | Analog Output 1 | `%QW0` | `[GPIO 4 ]` | Buzzer (PWM) |
 | I2C Expansion | j1 I2c | `GPIO 21 (SDA) / GPIO 22 (SCL)` | Spare I2C Header |
+
+![]([Images/vlcsnap-00001.png)
 
 ## Links
 - **OSHWLab Project Page:** https://oshwlab.com/kessoglou/project_zqxhwkbu
